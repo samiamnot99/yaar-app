@@ -1,0 +1,8 @@
+{
+  "name": "yaar-app",
+  "version": "1.0.0",
+  "description": "Yaar — your AI friend",
+  "engines": {
+    "node": ">=18"
+  }
+}
